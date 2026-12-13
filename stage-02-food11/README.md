@@ -2,7 +2,14 @@
 
 本项目复现李宏毅机器学习 2022 春季课程的 HW03。任务是训练一个卷积神经网络，将食物照片分到 11 个类别中。
 
-- [课程 HW03](https://github.com/virginiakm1988/ML2022-Spring/tree/main/HW03)
+| 原作业要求 | 本次复现 | 实验结果 |
+| --- | --- | --- |
+| [李宏毅 HW03 官方讲义（PDF）](course-materials/HW03.pdf) | [模型与复现步骤](#模型) | [实验报告](results.md) · [预测示例](results/validation-examples.jpg) |
+
+讲义来自李宏毅《机器学习》2022 春季课程官方仓库。[官方讲义原件](https://github.com/virginiakm1988/ML2022-Spring/blob/main/HW03/HW03.pdf) · [官方作业 Notebook](https://github.com/virginiakm1988/ML2022-Spring/blob/main/HW03/HW03.ipynb)
+
+## 数据来源
+
 - [Food-11 数据集介绍与类别顺序](https://www.epfl.ch/labs/mmspg/downloads/food-image-datasets/)
 - [课程数据包](https://www.dropbox.com/s/6l2vcvxl54b0b6w/food11.zip?dl=1)
 
