@@ -1,0 +1,90 @@
+{
+  "checkpoint_epoch": 8,
+  "images": 3430,
+  "correct": 1684,
+  "accuracy": 0.4909620991253644,
+  "per_class": [
+    {
+      "category": "Bread",
+      "correct": 169,
+      "images": 362
+    },
+    {
+      "category": "Dairy product",
+      "correct": 27,
+      "images": 144
+    },
+    {
+      "category": "Dessert",
+      "correct": 319,
+      "images": 500
+    },
+    {
+      "category": "Egg",
+      "correct": 98,
+      "images": 327
+    },
+    {
+      "category": "Fried food",
+      "correct": 116,
+      "images": 326
+    },
+    {
+      "category": "Meat",
+      "correct": 270,
+      "images": 449
+    },
+    {
+      "category": "Noodles/Pasta",
+      "correct": 106,
+      "images": 147
+    },
+    {
+      "category": "Rice",
+      "correct": 4,
+      "images": 96
+    },
+    {
+      "category": "Seafood",
+      "correct": 119,
+      "images": 347
+    },
+    {
+      "category": "Soup",
+      "correct": 340,
+      "images": 500
+    },
+    {
+      "category": "Vegetable/Fruit",
+      "correct": 116,
+      "images": 232
+    }
+  ],
+  "most_common_errors": [
+    {
+      "actual": "Seafood",
+      "predicted": "Dessert",
+      "images": 80
+    },
+    {
+      "actual": "Meat",
+      "predicted": "Dessert",
+      "images": 79
+    },
+    {
+      "actual": "Seafood",
+      "predicted": "Meat",
+      "images": 78
+    },
+    {
+      "actual": "Dairy product",
+      "predicted": "Dessert",
+      "images": 71
+    },
+    {
+      "actual": "Egg",
+      "predicted": "Bread",
+      "images": 70
+    }
+  ]
+}

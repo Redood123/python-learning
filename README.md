@@ -27,3 +27,7 @@
 | 18 | [搜索旋转排序数组](problem-18/) | [代码](problem-18/solution.py) | [原题](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | [对话](https://www.doubao.com/thread/xJcDMqbNQgEL6aukD) | [3/3](problem-18/测试结果.md) |
 | 19 | [在排序数组中查找元素的第一个和最后一个位置](problem-19/) | [代码](problem-19/solution.py) | [原题](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/) | [对话](https://www.doubao.com/thread/xXZrayWA2rlnrLMRW) | [3/3](problem-19/测试结果.md) |
 | 20 | [有效的数独](problem-20/) | [代码](problem-20/solution.py) | [原题](https://leetcode.cn/problems/valid-sudoku/) | [对话](https://www.doubao.com/thread/xyrtd4aP4JyjLegTy) | [4/4](problem-20/测试结果.md) |
+
+## 第二阶段 · 深度学习基础
+
+[HW03 · Food-11 食物图片分类](stage-02-food11/) · PyTorch CNN，验证集最高准确率 49.10%，生成 3,347 条测试集预测。
