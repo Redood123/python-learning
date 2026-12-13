@@ -5,7 +5,7 @@
 | 阶段 | 完成内容 | 查看作业 |
 | --- | --- | --- |
 | 第一阶段 · Python 基础 | 20 道力扣中等题，每题附 Python 解法、本地用例结果和 AI 对话 | [查看 20 道题及测试记录](stage-01-python/README.md) |
-| 第二阶段 · 深度学习基础 | 复现李宏毅 HW03，训练 CNN 识别 11 类食物，并比较随机左右翻转的效果 | [原作业讲义（PDF）](stage-02-food11/course-materials/HW03.pdf) · [项目说明与复现命令](stage-02-food11/README.md) · [实验报告](stage-02-food11/results.md) · [AI 对话](https://chatgpt.com/share/6b1e8bbb-08a0-83e8-abc0-735d994667f6) |
+| 第二阶段 · 深度学习基础 | 复现李宏毅 HW03，训练 CNN 识别 11 类食物，并比较随机左右翻转的效果 | [原作业讲义（PDF）](stage-02-food11/course-materials/HW03.pdf) · [项目说明与复现命令](stage-02-food11/README.md) · [实验报告](stage-02-food11/results.md) · [AI 对话](https://chatgpt.com/share/6b1e9203-9a50-83e8-bb8f-085b793cc9cb) |
 
 ## 第二阶段 · Food-11 实验结果
 

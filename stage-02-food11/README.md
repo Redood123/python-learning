@@ -50,4 +50,4 @@ python evaluate.py --data ./data/food11 --checkpoint ./runs/flip/best.pt --outpu
 
 ## AI 辅助记录
 
-使用 ChatGPT Codex 辅助理解数据和模型流程、搭建代码、排查环境并执行实验。[项目 AI 交互对话](https://chatgpt.com/share/6b1e8bbb-08a0-83e8-abc0-735d994667f6)
+使用 ChatGPT Codex 辅助理解数据和模型流程、搭建代码、排查环境并执行实验。[项目 AI 交互对话](https://chatgpt.com/share/6b1e9203-9a50-83e8-bb8f-085b793cc9cb)
