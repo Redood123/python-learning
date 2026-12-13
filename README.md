@@ -1,5 +1,19 @@
-# python-learning
-用于记录Python基础学习中练习的力扣20道Python中等难度题目  过程中与AI交互对话辅助完成题目的对话链接和具体每题代码测试结果
+# 课题组基础科研训练作业
+
+本仓库记录 Python 算法练习和 Food-11 食物图片分类实验，按阶段归档代码、测试结果和 AI 交互记录。[课题组任务说明](https://github.com/STAIR-BUPT/Basic-Research-Training)
+
+| 阶段 | 完成内容 | 查看作业 |
+| --- | --- | --- |
+| 第一阶段 · Python 基础 | 20 道力扣中等题，每题附 Python 解法、本地用例结果和 AI 对话 | [逐题索引](#python-practice) |
+| 第二阶段 · 深度学习基础 | 复现李宏毅 HW03，训练 CNN 识别 11 类食物，并比较随机左右翻转的效果 | [项目说明与复现命令](stage-02-food11/README.md) · [实验报告](stage-02-food11/results.md) · [AI 对话](https://chatgpt.com/share/6b1e8bbb-08a0-83e8-abc0-735d994667f6) |
+
+## 第二阶段 · Food-11 实验结果
+
+两组模型都在 9,866 张图片上训练 8 轮，再用同一批 3,430 张验证图片选择最佳权重。基础模型认对 1,628 张（47.46%），加入随机左右翻转后认对 1,684 张（49.10%）。最终模型为 3,347 张测试图片生成了分类预测。
+
+[查看预测正误示例](stage-02-food11/results/validation-examples.jpg) · [逐类验证结果](stage-02-food11/results/validation.json) · [测试集预测 CSV](stage-02-food11/results/test_predictions.csv) · [模型权重](stage-02-food11/results/best.pt)
+
+<a id="python-practice"></a>
 
 ## 第一阶段 · Python 基础
 
@@ -27,7 +41,3 @@
 | 18 | [搜索旋转排序数组](problem-18/) | [代码](problem-18/solution.py) | [原题](https://leetcode.cn/problems/search-in-rotated-sorted-array/) | [对话](https://www.doubao.com/thread/xJcDMqbNQgEL6aukD) | [3/3](problem-18/测试结果.md) |
 | 19 | [在排序数组中查找元素的第一个和最后一个位置](problem-19/) | [代码](problem-19/solution.py) | [原题](https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/) | [对话](https://www.doubao.com/thread/xXZrayWA2rlnrLMRW) | [3/3](problem-19/测试结果.md) |
 | 20 | [有效的数独](problem-20/) | [代码](problem-20/solution.py) | [原题](https://leetcode.cn/problems/valid-sudoku/) | [对话](https://www.doubao.com/thread/xyrtd4aP4JyjLegTy) | [4/4](problem-20/测试结果.md) |
-
-## 第二阶段 · 深度学习基础
-
-[HW03 · Food-11 食物图片分类](stage-02-food11/) · PyTorch CNN，验证集最高准确率 49.10%，生成 3,347 条测试集预测。
